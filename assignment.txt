@@ -1,0 +1,130 @@
+AI Engineering & Data Science Intern 
+Assignment at LunarTech 
+AI Interview Agent — Technical Assignment 
+Assignment Duration: 7 Days 
+Role: AI Engineering & LLM Workflow Intern 
+Project Area: Conversational AI, LLMs, V oice Interfaces, and Agent Workflows 
+Goal: To assess your ability to design, integrate, and prototype an AI-powered voice interview 
+agent that simulates a real-world user interaction scenario. 
+Project Background & Context 
+LunarTech is building a voice-based AI agent that can conduct real-time, human-like interviews 
+with applicants to our AI/Data Science bootcamps. This system should mimic the behavior of an 
+HR or admissions team: 
+ • Interviewing candidates 
+ • Collecting structured data 
+ • Answering frequently asked questions 
+ • Providing summaries for human reviewers 
+ • Making the user feel heard and engaged 
+You are tasked with building an MVP (minimum viable prototype) of this system, using publicly 
+available tools and models. 
+Your Core Assignment Tasks 
+1. Conversational Workflow using LLM 
+ • Design an LLM-powered interview flow using prompt orchestration or a 
+framework like LangChain or Guidance (optional). 
+ • At minimum, the agent should ask 5 questions: 
+ • What is your full name and background? 
+ • Why are you interested in joining the program?
+
+• What’s your experience with data science or AI? 
+ • What are your short-term and long-term goals? 
+ • Are you ready to start immediately? If not, when? 
+ • Ensure the flow: 
+ • Waits for an answer before continuing 
+ • Can rephrase questions if the user doesn’t respond clearly 
+ • Tracks key responses internally 
+2.  Speech-to-Text and Text-to-Speech Integration 
+ • Use any of the following for Speech Recognition (STT): 
+ • OpenAI Whisper 
+ • Google Cloud Speech-to-Text 
+ • V osk or Mozilla DeepSpeech (open source) 
+ • For Text-to-Speech (TTS): 
+ • Google Cloud Text-to-Speech 
+ • ElevenLabs (free tier) 
+ • pyttsx3 (local, offline) 
+ • The agent should: 
+ • Ask questions via speech 
+ • Accept spoken input from the user 
+ • Convert user voice input into text 
+ • Send that text to the LLM for processing 
+ • Speak the LLM's response back to the user 
+3. Real-Time Summarization 
+ • After the interview ends, prompt the LLM to: 
+ • Summarize the candidate’s answers 
+ • Extract basic structured fields: name, interest level, readiness, 
+background
+
+• Format this as JSON or Markdown (for human consumption) 
+4. Data Logging and Session Memory 
+ • Save the entire interaction session to a file: 
+ • Timestamps of each question and answer 
+ • Transcript of entire interaction 
+ • Final summary and metadata 
+ • Bonus: Store this in a CSV or simple SQLite DB 
+5. Q&A Capability (Optional but Encouraged) 
+ • Train or fine-tune a mini QA system (or simulate it via prompt 
+engineering) 
+ • The user should be able to ask: 
+ • “What’s the cost of the program?” 
+ • “Do I need a technical background?” 
+ • “Can I do this part-time?” 
+ • Agent should respond using pre-provided FAQ context 
+ 
+Project Setup Guidelines 
+ • Python (preferred) or Node.js 
+ • Use of LLM APIs (OpenAI GPT-4/3.5, Claude, Mistral, or local LLMs 
+welcome) 
+ • V oice input/output must be functional in demo 
+ • Provide example recordings or allow text-only fallback 
+ 
+Deliverables (Upload or GitHub Repo) 
+ • Codebase 
+ • Main Python script or Jupyter Notebook
+
+• requirements.txt or environment.yml 
+ • Instructions to run locally (include audio setup steps) 
+ • README.md 
+ • Clear description of: 
+ • Architecture 
+ • Tools/libraries used 
+ • API keys setup (if needed) 
+ • Known limitations and what you'd do next with more time 
+ • Presentation Video: 
+           Record a 45–60 minute walkthrough (screen share + headshot in corner) 
+showing: 
+ 1 Dataset loading and synthetic tabular generation. 
+ 2 Model implementations and training/testing. 
+ 3 Explainability results. 
+ 4 Running the demo with a sample. 
+ 5 Brief narration of the annex documents and how they’re prepared 
+for future reuse. 
+ 
+ • Bonus (If Time Allows) 
+ • Calendly or mock scheduler integration 
+ • Integration with database or simple CRM logic 
+ • Basic dashboard or HTML report of all sessions 
+ 
+Evaluation Criteria 
+Category 
+Description 
+Functionality
+
+Does the agent collect answers correctly? Can it speak and listen? 
+Prompt Design 
+Are the prompts clear, adaptive, and logical? 
+Technical Clarity 
+Is the code clean, modular, and documented? 
+Voice Integration 
+Does the voice agent feel smooth and usable? 
+Creativity 
+Has the candidate gone beyond basic requirements in design or experience? 
+Feasibility 
+Could this serve as a strong base for production expansion? 
+ 
+ 
+Notes 
+ • You do not need to fine-tune your own LLM or deploy full pipelines — 
+focus on prototyping behavior and logic. 
+ • We’re looking for technical clarity, resourcefulness, and intent, not 
+perfection. 
+ • If you’re unsure about a step, feel free to include a placeholder and 
+document how you'd solve it.

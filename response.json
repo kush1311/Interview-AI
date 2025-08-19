@@ -1,0 +1,25 @@
+
+
+StatusCode        : 200
+StatusDescription : OK
+Content           : {"sessions":[{"session_id":1755600866,"started_at":1755600866.3681874,"summary":{"na
+                    me":"Coming Engineer","background":"Limited information provided","interest":"Job 
+                    description in various schools","e...
+RawContent        : HTTP/1.1 200 OK
+                    Content-Length: 692
+                    Content-Type: application/json
+                    Date: Tue, 19 Aug 2025 11:15:41 GMT
+                    Server: uvicorn
+                    
+                    {"sessions":[{"session_id":1755600866,"started_at":1755600866.3681874,"sum...
+Forms             : {}
+Headers           : {[Content-Length, 692], [Content-Type, application/json], [Date, Tue, 19 Aug 2025 
+                    11:15:41 GMT], [Server, uvicorn]}
+Images            : {}
+InputFields       : {}
+Links             : {}
+ParsedHtml        : mshtml.HTMLDocumentClass
+RawContentLength  : 692
+
+
+

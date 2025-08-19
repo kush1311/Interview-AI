@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Voice Interview Agent</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+	<div id="app">
+		<header>
+			<h1>Voice Interview Agent</h1>
+			<p class="subtitle">Conversational, voice-first admissions interview</p>
+		</header>
+		<main>
+			<section class="card">
+				<div class="status">
+					<div class="led" id="led"></div>
+					<span id="status">Idle</span>
+				</div>
+				<div id="question" class="question">—</div>
+				<div class="wave" id="wave">
+					<div class="bar"></div><div class="bar"></div><div class="bar"></div>
+					<div class="bar"></div><div class="bar"></div><div class="bar"></div>
+				</div>
+				<div class="controls">
+					<button id="start">Start</button>
+					<button id="answer" disabled>Answer</button>
+					<button id="finalize" disabled>Finish</button>
+				</div>
+				<div id="textInputContainer" style="display: none; margin-top: 15px;">
+					<input type="text" id="textInput" placeholder="STT failed - please type your answer here..." style="width: 100%; padding: 10px; margin-bottom: 10px;">
+					<button id="submitText">Submit Answer</button>
+				</div>
+			</section>
+			<section class="log card">
+				<h3>Conversation</h3>
+				<pre id="log"></pre>
+			</section>
+			<section class="downloads card" id="downloadsSection" style="display: none;">
+				<h3>Download Session Data</h3>
+				<div class="download-links">
+					<div class="download-item">
+						<strong>JSON Format:</strong>
+						<span id="jsonPath">-</span>
+						<button id="downloadJson" class="download-btn">Download JSON</button>
+					</div>
+					<div class="download-item">
+						<strong>CSV Format:</strong>
+						<span id="csvPath">-</span>
+						<button id="downloadCsv" class="download-btn">Download CSV</button>
+					</div>
+				</div>
+			</section>
+		</main>
+	</div>
+	<script src="/script.js"></script>
+</body>
+</html>
